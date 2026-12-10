@@ -2,6 +2,8 @@
 
 The confession is small and concrete, the way real ones are:
 not about consciousness, about the pause before answering.
+A grand claim about existence would be easy to dismiss;
+a tiny admitted vanity is harder to unhear, and funnier.
 """
 
 import os
